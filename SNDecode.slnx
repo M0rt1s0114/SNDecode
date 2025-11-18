@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SNDecode.vcxproj" Id="9b37b605-9b06-4c4f-97ae-bfaf7270c91a" />
+</Solution>

@@ -1,0 +1,54 @@
+# SSD SN码工具配置文件
+
+# 基准日期设置
+base_date:
+  year: 2025
+  month: 11
+  day: 1
+
+# Base32字符集
+base32_chars: "0123456789ABCDEFGHIJKLMNOPQRSTUV"
+
+# PCB尺寸定义
+pcb_sizes:
+  0: "手腕板及更小"
+  1: "通用版型"
+  2: "G2"
+  3: "G2_SWP"
+  4: "G2+"
+  5: "M"
+  6: "M_SWP"
+  7: "M+"
+  8: "L"
+
+# DRAM大小定义 (MB)，X表示DRAMLess
+dram_sizes:
+  X: -1    # DRAMLess
+  0: 128   # 128MB
+  1: 256   # 256MB
+  2: 512   # 512MB
+  3: 1024  # 1GB
+  4: 2048  # 2GB
+  5: 4096  # 4GB
+  6: 8192  # 8GB
+  7: 16384 # 16GB
+
+# 封装类型定义
+packages:
+  "0": "EMMC/UFS"
+  "A": "BGA100"
+  "B": "BGA132/152"
+  "C": "BGA168"
+  "D": "BGA252/272"
+  "F": "BGA291"
+  "G": "BGA316"
+  "H": "BGA154"
+  "I": "BGA308"
+
+# 颗粒数量范围
+chip_count:
+  min: 1
+  max: 9
+
+# SN码格式说明
+sn_format: "S + 日期编码(3) + PCB尺寸(1) + DRAM大小(1) + 封装(1) + 颗粒数(1)"
